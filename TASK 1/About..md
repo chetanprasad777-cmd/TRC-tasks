@@ -16,9 +16,12 @@ breadboard
 arduino uno 
 PIR sensor
 
-## PIR sensor
+## PIR sensor:
 inside the dome there are 2 pyroelectric elements(2 to cancel out noise) which sit close to each other whenever a 
 hot  body passes by it radiated invisible infrared radiations  which hits the dome also called Fresnel Lens which focuses
 the rays as it hits one of the pyroelectric elements a split second before the other and this creates a slight difference 
 in the readings of the two sensors(one gets +V and the other -V) for a short time interval and this signal passes to the microcontroller
 to detect motion. Keeping in mind the sensor produces a digital(high/low) output
+
+## link to project:
+https://wokwi.com/projects/483117164565227521
